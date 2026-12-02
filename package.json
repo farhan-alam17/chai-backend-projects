@@ -1,0 +1,17 @@
+{
+  "name": "chai-backend-projects",
+  "version": "1.0.0",
+  "description": "we are creating a full backend project with hitesh",
+  "keywords": [
+    "javascript",
+    "chai",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Farhan Alam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
